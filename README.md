@@ -6,7 +6,7 @@ I build small networks, configure Cisco devices, test whether they work, and doc
 
 **Start here:** Choose a lab below. Open **Diagram & simple explanation** to understand the setup without needing to know Cisco commands. Open **Technical details** for configurations, troubleshooting, and evidence.
 
-## The seven labs
+## The eight labs
 
 | Lab | The problem I solved | Explore |
 | --- | --- | --- |
@@ -17,6 +17,7 @@ I build small networks, configure Cisco devices, test whether they work, and doc
 | **05 — Route traffic between networks** · Static Routing & OSPF | Configure IPv4 and IPv6 routing, then troubleshoot why a router wasn't learning a route automatically. | [Diagram & simple explanation](labs/05-static-routing-and-ospf/SUMMARY.md) · [Technical details](labs/05-static-routing-and-ospf/README.md) |
 | **06 — Give addresses across networks and share an outside address** · DHCP Relay & NAT/PAT | Let PCs obtain IPv4 addresses from a remote DHCP server, then verify two clients sharing a router outside IPv4 address. | [Diagram & simple explanation](labs/06-dhcp-relay-and-nat-pat/SUMMARY.md) · [Technical details](labs/06-dhcp-relay-and-nat-pat/README.md) |
 | **07 — Protect a network and manage its switch securely** · Switch Security & SSH | Configure port security, DHCP snooping, DAI, and SSH. Trigger an unauthorized-MAC shutdown and recover the switch port. | [Diagram & simple explanation](labs/07-switch-security-and-ssh/SUMMARY.md) · [Technical details](labs/07-switch-security-and-ssh/README.md) |
+| **08 — Build a whole enterprise network** · Enterprise Network Capstone (Mega Lab) | Integrate switching, routing, redundancy, security, IPv6, and wireless across multiple sites in one capstone topology. | [Diagram & simple explanation](labs/08-enterprise-network-capstone/SUMMARY.md) · [Technical details](labs/08-enterprise-network-capstone/README.md) |
 
 ## How to read each project
 
