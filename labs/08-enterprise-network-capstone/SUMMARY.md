@@ -2,7 +2,7 @@
 
 I used Cisco Packet Tracer to connect two offices to a shared network. I tested whether a computer in Office A could reach the server in Office B and use it to look up a name.
 
-[Technical write-up](README.md) · [Assessment screenshots](README.md#assessment) · [Packet Tracer activity](./CCNA_Mega_Lab__Jeremy_s_IT_Lab__PART_9_COMPLETE.pka)
+[Technical write-up](README.md) · [Assessment screenshots](README.md#assessment) · [Packet Tracer activity](./Lab%2008%20Enterprise%20Network%20Capstone.pka)
 
 ## Topology at a glance
 

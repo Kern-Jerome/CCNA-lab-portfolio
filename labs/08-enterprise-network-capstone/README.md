@@ -4,7 +4,7 @@
 
 I configured a two-office network in a guided, untimed activity. I used references and made corrections as I worked. The checks below follow traffic from the edge router to the server network and show where an access control test remained unresolved.
 
-[Plain-language summary](SUMMARY.md) · [Packet Tracer activity (.pka)](./CCNA_Mega_Lab__Jeremy_s_IT_Lab__PART_9_COMPLETE.pka) · [Verification](#verification) · [Assessment screenshots](#assessment)
+[Plain-language summary](SUMMARY.md) · [Packet Tracer activity (.pka)](./Lab%2008%20Enterprise%20Network%20Capstone.pka) · [Verification](#verification) · [Assessment screenshots](#assessment)
 
 ## Topology
 
