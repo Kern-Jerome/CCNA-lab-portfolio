@@ -2,6 +2,8 @@
 
 **Cisco Packet Tracer · Cisco IOS · Eight labs**
 
+Kern Jerome · LinkedIn: [linkedin.com/in/kern-jerome-7ab222234](https://www.linkedin.com/in/kern-jerome-7ab222234)
+
 Studying for the CCNA (target December 2026).
 
 I configure simulated networks, introduce faults and test what changes. Each lab pairs a diagram with commands, test results and troubleshooting notes.
@@ -42,4 +44,3 @@ Labs 01–07 include `.pkt` projects. Lab 08 includes a guided `.pka` activity. 
 - **VLAN:** A way to make separate logical networks on switches.
 - **Ping:** A quick test of whether one device can reach another.
 
-[Reusable lab documentation template](labs/_template/lab-writeup-template.md)

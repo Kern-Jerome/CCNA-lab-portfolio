@@ -24,3 +24,5 @@ The access switches connect users and devices. The distribution switches provide
 During the security checks, PC1 reached the server on a repeat test but received no replies from PC3. I checked the access list and the interface separately. I could show that the rule existed, but I couldn’t confirm that the switch was enforcing it or that it caused the failed ping.
 
 This was a guided, untimed exercise from Jeremy’s IT Lab. I used references and made corrections during the activity. The [technical write-up](README.md#verification) includes the device output and distinguishes the captured score from my later result.
+
+This is a self-directed training simulation, not a production network.
