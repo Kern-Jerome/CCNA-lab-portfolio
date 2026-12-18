@@ -40,5 +40,4 @@ These are **self-directed training projects**, not production or employer networ
 
 ## Also in this repository
 
-- [Python automation exercises](python-automation/) — small scripts for networking practice.
 - [Reusable lab documentation template](labs/_template/lab-writeup-template.md) — the format for future projects.
