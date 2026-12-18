@@ -1,33 +1,26 @@
-# Lab 08 — Build a whole enterprise network
+# Lab 08 — Connecting two offices
 
-**In one sentence:** I built a multi-site enterprise network end to end — switching, routing, redundancy, security, IPv6, and wireless in one topology — as the capstone of my CCNA studies, finishing at 1751/1753 (99.9%).
+I used Cisco Packet Tracer to connect two offices to a shared network. I tested whether a computer in Office A could reach the server in Office B and use it to look up a name.
 
-## The problem
+[Technical write-up](README.md) · [Assessment screenshots](README.md#assessment) · [Packet Tracer activity](./CCNA_Mega_Lab__Jeremy_s_IT_Lab__PART_9_COMPLETE.pka)
 
-Individual labs practice one skill at a time. A real network needs all of them working together: departments separated but able to communicate, backup paths that don't loop, gateways that fail over, addresses handed out automatically, and security that doesn't break legitimate traffic.
+## Topology at a glance
 
-## What I built
+![R1 connects two core switches to both offices. Each office has two distribution switches and three access switches. Office A hosts the wireless controller and Office B hosts the server.](topology.svg)
 
-- **Switching:** VLANs and trunking across multiple sites, spanning-tree root placement, EtherChannel, and inter-VLAN routing on multilayer switches.
-- **Redundancy:** HSRPv2 so gateways fail over for management, PC, and phone VLANs.
-- **Routing:** OSPFv2 across seven Layer-3 devices with equal-cost paths, plus static and floating routes.
-- **IP services:** DHCP with relay, NAT/PAT, NTP, SNMP, and Syslog — each verified end to end.
-- **Security:** Extended ACLs, port security, DHCP snooping, Dynamic ARP Inspection, and SSH hardening.
-- **IPv6 and wireless:** IPv6 addressing/routing alongside IPv4; WLC with WLANs mapped to VLANs and WPA2/WPA3 profiles.
+[Open the full-size diagram](topology.svg)
 
-## What I verified
+The access switches connect users and devices. The distribution switches provide a shared gateway for each network. The two core switches carry traffic between offices, and R1 connects the core to two simulated internet links.
 
-- Packet Tracer assessment: **1751/1753 (99.89%)** self-reported, 1750/1753 screenshot-verified.
-- OSPF adjacencies FULL; equal-cost routes present in the routing table.
-- NTP synchronized; SNMP traps and Syslog messages received at the server.
-- HSRP active/standby roles correct per VLAN; connectivity tested across sites.
+## What I checked
 
-This was a guided, untimed capstone with references open — it demonstrates integration and verification discipline rather than timed independent recall.
+- **Routing.** R1 learned two equal-cost paths to the server network, one through each core switch.
+- **Gateway redundancy.** Both distribution switches in Office B agreed on which one was active and which was standing by for the server network.
+- **Server access.** PC1 received four replies in four attempts on a repeat ping to SRV1. The server also answered a DNS lookup.
+- **Access control.** I found the access list on both Office A distribution switches, but neither VLAN 10 interface showed it applied inbound. Those two checks remain open.
 
-## What went wrong — and what I learned
+## What I learned
 
-The recurring miss early on wasn't configuration, it was proof: configs were usually right, but I hadn't captured the `show` output to demonstrate it. A verification checklist after every section fixed that. Two ACL assessment points stayed unresolved (suspected simulator grading quirk) and were retested later in independent practicals instead of assumed correct.
+During the security checks, PC1 reached the server on a repeat test but received no replies from PC3. I checked the access list and the interface separately. I could show that the rule existed, but I couldn’t confirm that the switch was enforcing it or that it caused the failed ping.
 
-**Takeaway:** a network isn't done when it's configured — it's done when you can prove it works.
-
-[Technical details](README.md)
+This was a guided, untimed exercise from Jeremy’s IT Lab. I used references and made corrections during the activity. The [technical write-up](README.md#verification) includes the device output and distinguishes the captured score from my later result.

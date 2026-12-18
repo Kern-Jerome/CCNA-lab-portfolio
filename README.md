@@ -1,31 +1,39 @@
 # CCNA Networking Lab Portfolio
 
-**Hands-on Cisco Packet Tracer projects** | Studying for the CCNA (target: December 2026)
+**Cisco Packet Tracer · Cisco IOS · Eight labs**
 
-I build small networks, configure Cisco devices, test whether they work, and document what I learned. Each project includes an easy-to-follow diagram, real test results, and a saved Packet Tracer project file.
+Studying for the CCNA (target December 2026).
 
-**Start here:** Choose a lab below. Open **Diagram & simple explanation** to understand the setup without needing to know Cisco commands. Open **Technical details** for configurations, troubleshooting, and evidence.
+I configure simulated networks, introduce faults and test what changes. Each lab pairs a diagram with commands, test results and troubleshooting notes.
 
-## The eight labs
+## Featured projects
 
-| Lab | The problem I solved | Explore |
+| Project | What I investigated | Evidence |
 | --- | --- | --- |
-| **01 — Connect two departments** · Router-on-a-Stick, Inter-VLAN Routing | Keep Sales and HR on separate networks while allowing communication through a router. | [Diagram & simple explanation](labs/01-router-on-a-stick-inter-vlan-routing/SUMMARY.md) · [Technical details](labs/01-router-on-a-stick-inter-vlan-routing/README.md) |
-| **02 — Prevent network loops** · Spanning Tree (STP) | Add backup connections between switches without letting traffic circulate endlessly. | [Diagram & simple explanation](labs/02-stp-root-bridge-and-loop-prevention/SUMMARY.md) · [Technical details](labs/02-stp-root-bridge-and-loop-prevention/README.md) |
-| **03 — Control network access** · Extended ACLs | Block one specific computer's ping traffic while allowing the other tested traffic. | [Diagram & simple explanation](labs/03-extended-acls/SUMMARY.md) · [Technical details](labs/03-extended-acls/README.md) |
-| **04 — Keep a switch connection available** · EtherChannel (LACP) | Combine two cables into one logical connection and verify it stays up when one member is disabled. | [Diagram & simple explanation](labs/04-etherchannel/SUMMARY.md) · [Technical details](labs/04-etherchannel/README.md) |
-| **05 — Route traffic between networks** · Static Routing & OSPF | Configure IPv4 and IPv6 routing, then troubleshoot why a router wasn't learning a route automatically. | [Diagram & simple explanation](labs/05-static-routing-and-ospf/SUMMARY.md) · [Technical details](labs/05-static-routing-and-ospf/README.md) |
-| **06 — Give addresses across networks and share an outside address** · DHCP Relay & NAT/PAT | Let PCs obtain IPv4 addresses from a remote DHCP server, then verify two clients sharing a router outside IPv4 address. | [Diagram & simple explanation](labs/06-dhcp-relay-and-nat-pat/SUMMARY.md) · [Technical details](labs/06-dhcp-relay-and-nat-pat/README.md) |
-| **07 — Protect a network and manage its switch securely** · Switch Security & SSH | Configure port security, DHCP snooping, DAI, and SSH. Trigger an unauthorized-MAC shutdown and recover the switch port. | [Diagram & simple explanation](labs/07-switch-security-and-ssh/SUMMARY.md) · [Technical details](labs/07-switch-security-and-ssh/README.md) |
-| **08 — Build a whole enterprise network** · Enterprise Network Capstone (Mega Lab) | Integrate switching, routing, redundancy, security, IPv6, and wireless across multiple sites in one capstone topology. | [Diagram & simple explanation](labs/08-enterprise-network-capstone/SUMMARY.md) · [Technical details](labs/08-enterprise-network-capstone/README.md) |
+| [05 · Routing and OSPF](labs/05-static-routing-and-ospf/README.md) | Two routers were neighbors, but a remote LAN route was missing. I compared link-state advertisements, reset the WAN interface and verified both routing tables. | [OSPF diagnosis and 4/4 ping replies](labs/05-static-routing-and-ospf/README.md#difficult-failure-full-neighbor-but-no-ospf-lan-route) |
+| [07 · Switch security and SSH](labs/07-switch-security-and-ssh/README.md) | I triggered a port-security violation, identified the unauthorized MAC address and recovered the port with the security policy intact. | [One violation and 4/4 replies after recovery](labs/07-switch-security-and-ssh/README.md#stage-6--intentional-port-security-violation-and-recovery) |
+| [08 · Enterprise capstone](labs/08-enterprise-network-capstone/SUMMARY.md) | I verified two equal-cost routes and checked which switch served as the active gateway in a guided two-office lab. | [Topology](labs/08-enterprise-network-capstone/topology.svg) · [Device output](labs/08-enterprise-network-capstone/README.md#verification) · [Assessment](labs/08-enterprise-network-capstone/README.md#assessment) |
 
-## How to read each project
+## All eight labs
 
-- **Diagram:** What is connected to what. Labels show the networks and important links.
-- **Problem and solution:** What I was trying to make the network do, in everyday language.
-- **Proof:** Actual ping results or device status from the test—not just a claim that it worked.
-- **Troubleshooting:** What failed, how I investigated, and what changed.
-- **Technical details and project file:** Cisco configuration and the editable `.pkt` simulation.
+Start with a diagram for a quick overview. Each technical write-up includes the Packet Tracer file, the checks I ran and the limits of those tests.
+
+| Lab | Network task | Explore |
+| --- | --- | --- |
+| **01 · Inter-VLAN routing** | Route traffic between Sales and HR using 802.1Q subinterfaces. | [Diagram](labs/01-router-on-a-stick-inter-vlan-routing/SUMMARY.md) · [Write-up](labs/01-router-on-a-stick-inter-vlan-routing/README.md) |
+| **02 · Spanning Tree** | Select a root bridge and observe blocked and forwarding ports during a link change. | [Diagram](labs/02-stp-root-bridge-and-loop-prevention/SUMMARY.md) · [Write-up](labs/02-stp-root-bridge-and-loop-prevention/README.md) |
+| **03 · Extended ACLs** | Block one host’s ping to a specific destination, test permitted traffic and roll back the change. | [Diagram](labs/03-extended-acls/SUMMARY.md) · [Write-up](labs/03-extended-acls/README.md) |
+| **04 · LACP EtherChannel** | Verify the bundle stays up with one member disabled. | [Diagram](labs/04-etherchannel/SUMMARY.md) · [Write-up](labs/04-etherchannel/README.md) |
+| **05 · Static routing and OSPF** | Test IPv4 and IPv6 routes and investigate a missing OSPF route. | [Diagram](labs/05-static-routing-and-ospf/SUMMARY.md) · [Write-up](labs/05-static-routing-and-ospf/README.md) |
+| **06 · DHCP relay and PAT** | Obtain a remote DHCP lease and check two clients sharing one outside address. | [Diagram](labs/06-dhcp-relay-and-nat-pat/SUMMARY.md) · [Write-up](labs/06-dhcp-relay-and-nat-pat/README.md) |
+| **07 · Switch security and SSH** | Test port security, DHCP snooping, Dynamic ARP Inspection and SSH access. | [Diagram](labs/07-switch-security-and-ssh/SUMMARY.md) · [Write-up](labs/07-switch-security-and-ssh/README.md) |
+| **08 · Enterprise capstone** | Connect two offices through a redundant core in Jeremy’s IT Lab Mega Lab. | [Diagram](labs/08-enterprise-network-capstone/SUMMARY.md) · [Write-up](labs/08-enterprise-network-capstone/README.md) |
+
+## How to read the results
+
+These are training simulations. Ping counts describe the specific tests shown. Switch and routing tables show device state at the time of each check. In Lab 08, I separate the saved assessment screenshots from my later score and identify the two unresolved ACL items.
+
+Labs 01–07 include `.pkt` projects. Lab 08 includes a guided `.pka` activity. Open either type in Cisco Packet Tracer.
 
 ### A few useful terms
 
@@ -34,10 +42,4 @@ I build small networks, configure Cisco devices, test whether they work, and doc
 - **VLAN:** A way to make separate logical networks on switches.
 - **Ping:** A quick test of whether one device can reach another.
 
-**Tools used:** Cisco Packet Tracer · Cisco IOS command line
-
-These are **self-directed training projects**, not production or employer networks. I describe only tests I performed. Some labs verify device status and failover behavior rather than end-to-end traffic or performance measurements.
-
-## Also in this repository
-
-- [Reusable lab documentation template](labs/_template/lab-writeup-template.md) — the format for future projects.
+[Reusable lab documentation template](labs/_template/lab-writeup-template.md)

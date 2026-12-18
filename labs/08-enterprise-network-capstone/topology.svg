@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Lab 08 · Two-office Packet Tracer network</title>
+<desc id="desc">R1 has two simulated WAN links and connects to CSW1 and CSW2. Both core switches connect to each office's pair of distribution switches. Each of three access switches per office has links to both distribution switches. Office A hosts WLC1 and Office B hosts SRV1.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#132b45}
+.title{font-weight:700;font-size:30px;letter-spacing:-.6px}
+.label{font-weight:700;font-size:21px}
+.sub{font-size:17px;fill:#435c71}
+.small{font-size:16px;font-weight:700;letter-spacing:1px}
+.light{fill:#fff}
+.note{font-size:17px;fill:#41596c}
+</style>
+
+<rect x="1" y="1" width="1198" height="798" rx="20" fill="#ffffff" stroke="#c7d4df" stroke-width="1.6"/>
+<text x="34" y="51" class="title" text-anchor="start">Two-office network</text>
+<text x="35" y="81" class="sub" text-anchor="start">Lab 08  /  Logical topology</text>
+<path d="M975 38 L1010 38" fill="none" stroke="#2a67b5" stroke-width="3.6" stroke-linecap="round"/>
+<text x="1024" y="44" class="sub" text-anchor="start">Routed link</text>
+<path d="M975 67 L1010 67" fill="none" stroke="#087969" stroke-width="3.6" stroke-linecap="round"/>
+<text x="1024" y="73" class="sub" text-anchor="start">Switch trunk</text>
+<path d="M975 96 L1010 96" fill="none" stroke="#70889a" stroke-width="3.6" stroke-linecap="round"/>
+<text x="1024" y="102" class="sub" text-anchor="start">Access link</text>
+<rect x="18" y="305" width="574" height="451" rx="16" fill="#effaf6" stroke="#acd8cb" stroke-width="1.6"/>
+<rect x="608" y="305" width="574" height="451" rx="16" fill="#f0f7ff" stroke="#b6cde7" stroke-width="1.6"/>
+<path d="M584 71 L584 117" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<path d="M616 71 L616 117" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<text x="641" y="99" class="sub" text-anchor="start">Dual WAN</text>
+<path d="M600 139 L400 232" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<path d="M600 139 L800 232" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<path d="M400 228 L800 228" fill="none" stroke="#2a67b5" stroke-width="2.7" stroke-linecap="round"/>
+<path d="M400 236 L800 236" fill="none" stroke="#2a67b5" stroke-width="2.7" stroke-linecap="round"/>
+<text x="600" y="215" class="sub" text-anchor="middle">Layer 3 EtherChannel</text>
+<path d="M400 232 L174 412" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M400 232 L174 412" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<path d="M800 232 L174 412" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M800 232 L174 412" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<path d="M400 232 L436 412" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M400 232 L436 412" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<path d="M800 232 L436 412" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M800 232 L436 412" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<path d="M400 232 L764 412" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M400 232 L764 412" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<path d="M800 232 L764 412" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M800 232 L764 412" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<path d="M400 232 L1026 412" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M400 232 L1026 412" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<path d="M800 232 L1026 412" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M800 232 L1026 412" fill="none" stroke="#2a67b5" stroke-width="3" stroke-linecap="round"/>
+<rect x="481" y="23" width="238" height="48" rx="10" fill="#f4f8fc" stroke="#aac1d6" stroke-width="1.6"/>
+<text x="600" y="54" class="label" text-anchor="middle">Simulated Internet</text>
+<rect x="503" y="115" width="194" height="48" rx="10" fill="#143655" stroke="#143655" stroke-width="1.6"/>
+<text x="600" y="146" class="label light" text-anchor="middle">R1 · Edge router</text>
+<rect x="315" y="208" width="170" height="48" rx="10" fill="#143655" stroke="#143655" stroke-width="1.6"/>
+<text x="400" y="239" class="label light" text-anchor="middle">CSW1 · Core</text>
+<rect x="715" y="208" width="170" height="48" rx="10" fill="#143655" stroke="#143655" stroke-width="1.6"/>
+<text x="800" y="239" class="label light" text-anchor="middle">CSW2 · Core</text>
+<text x="48" y="352" class="title" text-anchor="start">Office A</text>
+<path d="M174 408 L436 408" fill="none" stroke="#087969" stroke-width="2.7" stroke-linecap="round"/>
+<path d="M174 416 L436 416" fill="none" stroke="#087969" stroke-width="2.7" stroke-linecap="round"/>
+<text x="305" y="402" class="sub" text-anchor="middle">Po1</text>
+<path d="M174 412 L123 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M174 412 L123 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M436 412 L123 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M436 412 L123 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M123 550 L123 639" fill="none" stroke="#70889a" stroke-width="3" stroke-linecap="round"/>
+<path d="M174 412 L305 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M174 412 L305 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M436 412 L305 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M436 412 L305 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M305 550 L305 639" fill="none" stroke="#70889a" stroke-width="3" stroke-linecap="round"/>
+<path d="M174 412 L487 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M174 412 L487 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M436 412 L487 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M436 412 L487 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M487 550 L487 639" fill="none" stroke="#70889a" stroke-width="3" stroke-linecap="round"/>
+<rect x="99" y="388" width="150" height="48" rx="10" fill="#086e62" stroke="#086e62" stroke-width="1.6"/>
+<text x="174" y="419" class="label light" text-anchor="middle">DSW-A1</text>
+<rect x="361" y="388" width="150" height="48" rx="10" fill="#086e62" stroke="#086e62" stroke-width="1.6"/>
+<text x="436" y="419" class="label light" text-anchor="middle">DSW-A2</text>
+<rect x="47.5" y="526" width="151" height="48" rx="10" fill="#fff" stroke="#408e83" stroke-width="1.6"/>
+<text x="123" y="557" class="label" text-anchor="middle">ASW-A1</text>
+<rect x="37" y="629" width="172" height="76" rx="10" fill="#fff" stroke="#bfdcd2" stroke-width="1.6"/>
+<text x="123" y="660" class="small" text-anchor="middle">WLC1 + LWAP1</text>
+<text x="123" y="686" class="sub" text-anchor="middle">Laptop1 · Wi-Fi</text>
+<rect x="229.5" y="526" width="151" height="48" rx="10" fill="#fff" stroke="#408e83" stroke-width="1.6"/>
+<text x="305" y="557" class="label" text-anchor="middle">ASW-A2</text>
+<rect x="219" y="629" width="172" height="76" rx="10" fill="#fff" stroke="#bfdcd2" stroke-width="1.6"/>
+<text x="305" y="660" class="label" text-anchor="middle">Phone1</text>
+<text x="305" y="686" class="sub" text-anchor="middle">PC1</text>
+<rect x="411.5" y="526" width="151" height="48" rx="10" fill="#fff" stroke="#408e83" stroke-width="1.6"/>
+<text x="487" y="557" class="label" text-anchor="middle">ASW-A3</text>
+<rect x="401" y="629" width="172" height="76" rx="10" fill="#fff" stroke="#bfdcd2" stroke-width="1.6"/>
+<text x="487" y="660" class="label" text-anchor="middle">Phone2</text>
+<text x="487" y="686" class="sub" text-anchor="middle">PC2</text>
+<text x="305" y="738" class="sub" text-anchor="middle">VLANs 10, 20, 40 and 99</text>
+<text x="1152" y="352" class="title" text-anchor="end">Office B</text>
+<path d="M764 408 L1026 408" fill="none" stroke="#087969" stroke-width="2.7" stroke-linecap="round"/>
+<path d="M764 416 L1026 416" fill="none" stroke="#087969" stroke-width="2.7" stroke-linecap="round"/>
+<text x="895" y="402" class="sub" text-anchor="middle">Po1</text>
+<path d="M764 412 L713 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M764 412 L713 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M1026 412 L713 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M1026 412 L713 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M713 550 L713 639" fill="none" stroke="#70889a" stroke-width="3" stroke-linecap="round"/>
+<path d="M764 412 L895 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M764 412 L895 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M1026 412 L895 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M1026 412 L895 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M895 550 L895 639" fill="none" stroke="#70889a" stroke-width="3" stroke-linecap="round"/>
+<path d="M764 412 L1077 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M764 412 L1077 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M1026 412 L1077 550" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M1026 412 L1077 550" fill="none" stroke="#087969" stroke-width="3" stroke-linecap="round"/>
+<path d="M1077 550 L1077 639" fill="none" stroke="#70889a" stroke-width="3" stroke-linecap="round"/>
+<rect x="689" y="388" width="150" height="48" rx="10" fill="#215a9e" stroke="#215a9e" stroke-width="1.6"/>
+<text x="764" y="419" class="label light" text-anchor="middle">DSW-B1</text>
+<rect x="951" y="388" width="150" height="48" rx="10" fill="#215a9e" stroke="#215a9e" stroke-width="1.6"/>
+<text x="1026" y="419" class="label light" text-anchor="middle">DSW-B2</text>
+<rect x="637.5" y="526" width="151" height="48" rx="10" fill="#fff" stroke="#5782b6" stroke-width="1.6"/>
+<text x="713" y="557" class="label" text-anchor="middle">ASW-B1</text>
+<rect x="627" y="629" width="172" height="76" rx="10" fill="#fff" stroke="#bfd4e6" stroke-width="1.6"/>
+<text x="713" y="660" class="small" text-anchor="middle">LWAP2</text>
+<text x="713" y="686" class="sub" text-anchor="middle">Laptop2 · Wi-Fi</text>
+<rect x="819.5" y="526" width="151" height="48" rx="10" fill="#fff" stroke="#5782b6" stroke-width="1.6"/>
+<text x="895" y="557" class="label" text-anchor="middle">ASW-B2</text>
+<rect x="809" y="629" width="172" height="76" rx="10" fill="#fff" stroke="#bfd4e6" stroke-width="1.6"/>
+<text x="895" y="660" class="label" text-anchor="middle">Phone3</text>
+<text x="895" y="686" class="sub" text-anchor="middle">PC3</text>
+<rect x="1001.5" y="526" width="151" height="48" rx="10" fill="#fff" stroke="#5782b6" stroke-width="1.6"/>
+<text x="1077" y="557" class="label" text-anchor="middle">ASW-B3</text>
+<rect x="991" y="629" width="172" height="76" rx="10" fill="#fff" stroke="#bfd4e6" stroke-width="1.6"/>
+<text x="1077" y="660" class="label" text-anchor="middle">SRV1</text>
+<text x="1077" y="686" class="sub" text-anchor="middle">10.5.0.4</text>
+<text x="895" y="738" class="sub" text-anchor="middle">VLANs 10, 20, 30 and 99</text>
+<text x="600" y="784" class="note" text-anchor="middle">Each access switch connects to both distribution switches. Endpoints are grouped by access switch.</text>
+</svg>
